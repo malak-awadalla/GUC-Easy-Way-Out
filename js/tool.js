@@ -10,7 +10,7 @@ const tools = {
 
 const name = new URLSearchParams(location.search).get('tool');
 
-if (Object.hasOwn(tools, name)) {
+if (Object.keys(tools).includes(name)) {
   const [title, address] = tools[name];
   const frame = document.querySelector('#tool');
   document.title = title + ' | GUC Easy Way Out';
