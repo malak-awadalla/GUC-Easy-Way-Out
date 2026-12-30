@@ -1,49 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us</title>
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-[url('yes.jpg')] bg-cover bg-center flex items-center justify-center min-h-screen">
-    <div class="flex flex-col items-center mt-10 mx-auto w-full max-w-[1000px] px-4 sm:px-6 lg:px-8">
+    <meta name="description" content="Get in touch!" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+    />
+    <link rel="icon" href="image/favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/nav.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="wrap">
+        <!-- Header and menu: keep the same on every page -->
+        <header class="site-header">
+          <a class="link back" href="index.html"
+            ><svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5l-5 5 5 5"></path></svg
+            >Back</a
+          >
+          <a class="link brand" href="index.html">GUC Easy Way Out</a>
+          <button class="link menu-button" type="button" popovertarget="menu">Menu</button>
+          <nav class="menu" id="menu" aria-label="Main" popover>
+            <a class="link" href="index.html">Home</a>
+            <a class="link" href="guc-handouts.html">Handouts</a>
+            <a class="link" href="../GUC-calculator/index.html">Calculator</a>
+            <a class="link" href="../GUC-Clubs/index.html">Clubs</a>
+            <a class="link" href="Courses-platform.html">Courses</a>
+            <a class="link" href="about-us.html" aria-current="page">About</a>
+          </nav>
+        </header>
 
-    <div class="flex flex-col text-center mb-10">
-        <a href="index.html" class=" font-extrabold text-5xl sm:text-7xl text-white">ABOUT US</a>
-        <a href="index.html" class="mt-4 text-gray-400 ">Click to Return</a>
-    </div>
-    <div class=" flex flex-col items-center space-y-12 mb-10 mt-10 ">
-    <p class="text-white font-semibold  text-base sm:text-lg lg:text-xl">This platform is a passion project, created by a fellow GUC (MET '28) student only for GUCians. We've designed this space to help you navigate university life and to make everyone's university experience easier. 
-        For optimal viewing, we suggest using a laptop or desktop.
-    </p>
-    <p class="text-white font-semibold  text-base sm:text-lg lg:text-xl">Want to contribute? I believe we're stronger when we work together. If you have a project you'd like to share with the GUC community, new information to add to our existing resources, or simply want to help out, I'm open to discussing ideas and collaborating. Feel free to contact me on any of my social media platforms.
-    </p>
-    <p class="text-white font-semibold  text-base sm:text-lg lg:text-xl">Have a question or need some help? Don't hesitate to reach out. Let's build something great together!"
-    </p>
-
-    <div class="flex flex-row gap-6 text-white font-semibold w-full sm:w-auto ">
-    <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="bg-gray-400 rounded-md shadow-[2px_2px_10px_#9b9b9b] hover:bg-gray-600 w-full sm:w-36 p-4 justify-center flex items-center ">LinkedIn</a>
-    <a  href="mailto:malak.abdulgawad1934@gmail.com" target="_blank" class="bg-gray-400 rounded-md w-full sm:w-36 justify-center flex items-center shadow-[2px_2px_10px_#9b9b9b] hover:bg-gray-600 ">Mail</a>
-    <a href="https://www.instagram.com/_some1.unknown/" target="_blank" class="bg-gray-400 rounded-md w-full sm:w-36 justify-center flex items-center shadow-[2px_2px_10px_#9b9b9b] hover:bg-gray-600 ">Instagram</a>
-    </div>
-
-    </div>
-    
-    <div class="mt-10 w-screen bg-transparent flex flex-col items-center ">
-            <div class=" flex flex-row  items-center gap-4 mt-3">
-                <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image.png" >
-                </a>
-                <a href="mailto:malak.abdulgawad1934@gmail.com" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image (1).png" >
-                </a>
-                <a href="https://www.instagram.com/_some1.unknown/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\insta.png" >
-                </a>
+        <main>
+          <!-- Title -->
+          <section class="hero small">
+            <div class="horizon" aria-hidden="true"></div>
+            <div class="hero-text">
+              <h1>About Us</h1>
+              <p>Get in touch!</p>
             </div>
-            <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="text-1xl font-semibold mb-3 mt-2 text-white text-center underline"> Developed by Malak Abdulgawad</a>
-            <h2 class=" text-white text-center" >©2025 GUC Easy Way Out. All Rights Reserved.</h2>
-    </div>
-     </div>   
+          </section>
 
-</body>
+          <!-- Page content -->
+          <section class="content">
+            <div class="prose">
+              <p>
+                This platform is a passion project, created by a fellow GUC (MET '28) student only for
+                GUCians. We've designed this space to help you navigate university life and to make everyone's
+                university experience easier. For optimal viewing, we suggest using a laptop or desktop.
+              </p>
+              <p>
+                Want to contribute? I believe we're stronger when we work together. If you have a project
+                you'd like to share with the GUC community, new information to add to our existing resources,
+                or simply want to help out, I'm open to discussing ideas and collaborating. Feel free to
+                contact me on any of my social media platforms.
+              </p>
+              <p>
+                Have a question or need some help? Don't hesitate to reach out. Let's build something great
+                together!
+              </p>
+            </div>
+            <div class="contact">
+              <a
+                class="card plum"
+                href="https://www.linkedin.com/in/malak-abdulgawad/"
+                target="_blank"
+                rel="noopener"
+                ><h2>LinkedIn</h2></a
+              >
+              <a class="card mauve-pale" href="mailto:malak.abdulgawad1934@gmail.com"><h2>Mail</h2></a>
+              <a
+                class="card champagne"
+                href="https://www.instagram.com/_some1.unknown/"
+                target="_blank"
+                rel="noopener"
+                ><h2>Instagram</h2></a
+              >
+            </div>
+          </section>
+        </main>
+
+        <!-- Footer: keep the same on every page -->
+        <footer class="site-footer">
+          <p class="tagline">Empowering GUCians One Click at a Time</p>
+          <div class="footer-row">
+            <span>© 2025 GUC Easy Way Out. Developed by Malak Abdulgawad</span>
+            <span class="footer-links">
+              <a
+                class="link"
+                href="https://www.linkedin.com/in/malak-abdulgawad/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+              <a class="link" href="https://www.instagram.com/_some1.unknown/" target="_blank" rel="noopener"
+                >Instagram</a
+              >
+              <a class="link" href="mailto:malak.abdulgawad1934@gmail.com">Email</a>
+            </span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
 </html>

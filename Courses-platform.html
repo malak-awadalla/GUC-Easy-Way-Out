@@ -1,61 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Courses Platforms</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        
-        .options-content:hover{
-            background-color: #585b69;
-            scale: 1.15;
-        }
+    <meta name="description" content="Find the most popular platforms for online learning here!" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+    />
+    <link rel="icon" href="image/favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/nav.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="wrap">
+        <!-- Header and menu: keep the same on every page -->
+        <header class="site-header">
+          <a class="link back" href="index.html"
+            ><svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5l-5 5 5 5"></path></svg
+            >Back</a
+          >
+          <a class="link brand" href="index.html">GUC Easy Way Out</a>
+          <button class="link menu-button" type="button" popovertarget="menu">Menu</button>
+          <nav class="menu" id="menu" aria-label="Main" popover>
+            <a class="link" href="index.html">Home</a>
+            <a class="link" href="guc-handouts.html">Handouts</a>
+            <a class="link" href="../GUC-calculator/index.html">Calculator</a>
+            <a class="link" href="../GUC-Clubs/index.html">Clubs</a>
+            <a class="link" href="Courses-platform.html" aria-current="page">Courses</a>
+            <a class="link" href="about-us.html">About</a>
+          </nav>
+        </header>
 
-        .options-content{
-            background-color: #6f8482;
-            padding: 30px;
-            box-shadow: 4px 4px 10px #555555;
-            border-radius: 12px;
-            margin-left: 20px;
-
-            
-        }
-    </style>
-</head>
-<body class="bg-[url('yes1.jpg')] bg-cover bg-center flex items-center justify-center ">
-    <div class="flex flex-col items-center mt-10 mx-auto w-full max-w-screen-lg px-4 sm:px-6 lg:px-8">
-
-    <div class="flex flex-col text-center mb-10">
-        <a href="index.html" class=" font-extrabold text-5xl sm:text-7xl text-white">COURSES PLATFORMS</a>
-        <a href="index.html" class="mt-4 text-white ">Find the most popular platforms for online learning here! </a>
-    </div>
-    <div class=" flex flex-col items-center space-y-12 mb-10 mt-10 ">
-    <p class="text-white font-semibold text-xl">Proactively engaging in supplemental coursework throughout your academic tenure is crucial for both developing new skills and addressing areas for improvement. It is highly recommended to explore your personal interests and strategically focus on learning skills that are currently in high demand in your field to help you build a successful, long-lasting career. Check these platforms for courses you need, they might help:</p>
-    <div class=" mb-20 text-white font-semibold justify-center flex flex-wrap gap-y-8 ">
-        <a href="https://www.coursera.org/" target="_blank" class="options-content w-full sm:w-auto">Coursera</a>
-        <a href="https://cognitiveclass.ai/" target="_blank" class="options-content w-full sm:w-auto">Cognitive Class</a>
-        <a href="https://www.udemy.com/" target="_blank" class="options-content w-full sm:w-auto">Udemy</a>
-        <a href="https://www.udacity.com/dashboard" target="_blank" class="options-content w-full sm:w-auto">Udacity</a>
-        <a href="https://sprints.ai/en-sa" target="_blank" class="options-content w-full sm:w-auto">Sprints</a>
-    </div>
-
-    <p class="mt-10 text-white font-semibold text-xl">Connecting with platforms like LinkedIn is a great idea too because it gives you a better sense of what skills are needed in the job market today.</p>
-    </div>
-    
-    <div class="mt-10 w-full w-screen bg-transparent flex flex-col items-center ">
-            <div class=" flex flex-row  items-center gap-4 mt-3">
-                <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image.png" >
-                </a>
-                <a href="mailto:malak.abdulgawad1934@gmail.com" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image (1).png" >
-                </a>
-                <a href="https://www.instagram.com/_some1.unknown/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\insta.png" >
-                </a>
+        <main>
+          <!-- Title -->
+          <section class="hero small">
+            <div class="horizon" aria-hidden="true"></div>
+            <div class="hero-text">
+              <h1>Courses Platforms</h1>
+              <p>Find the most popular platforms for online learning here!</p>
             </div>
-            <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="text-1xl font-semibold mb-3 mt-2 text-white text-center underline"> Developed by Malak Abdulgawad</a>
-            <h2 class=" text-white text-center" >©2025 Courses Platforms. All Rights Reserved.</h2>
-    </div>
-     </div>   
+          </section>
 
-</body>
+          <!-- Page content -->
+          <section class="content">
+            <div class="prose">
+              <p>
+                Proactively engaging in supplemental coursework throughout your academic tenure is crucial for
+                both developing new skills and addressing areas for improvement. It is highly recommended to
+                explore your personal interests and strategically focus on learning skills that are currently
+                in high demand in your field to help you build a successful, long-lasting career. Check these
+                platforms for courses you need, they might help:
+              </p>
+            </div>
+            <div class="bento">
+              <a class="card wide plum" href="https://www.coursera.org/" target="_blank" rel="noopener">
+                <span class="wordmark" aria-hidden="true">C</span>
+                <div class="card-text"><h2>Coursera</h2></div>
+              </a>
+              <a class="card mauve" href="https://cognitiveclass.ai/" target="_blank" rel="noopener">
+                <span class="wordmark" aria-hidden="true">C</span>
+                <div class="card-text"><h2>Cognitive Class</h2></div>
+              </a>
+              <a class="card mauve-pale" href="https://www.udemy.com/" target="_blank" rel="noopener">
+                <span class="wordmark" aria-hidden="true">U</span>
+                <div class="card-text"><h2>Udemy</h2></div>
+              </a>
+              <a
+                class="card wide champagne"
+                href="https://www.udacity.com/dashboard"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="wordmark" aria-hidden="true">U</span>
+                <div class="card-text"><h2>Udacity</h2></div>
+              </a>
+              <a class="card wide mauve" href="https://sprints.ai/en-sa" target="_blank" rel="noopener">
+                <span class="wordmark" aria-hidden="true">S</span>
+                <div class="card-text"><h2>Sprints</h2></div>
+              </a>
+            </div>
+            <div class="prose">
+              <p>
+                Connecting with platforms like LinkedIn is a great idea too because it gives you a better
+                sense of what skills are needed in the job market today.
+              </p>
+            </div>
+          </section>
+        </main>
+
+        <!-- Footer: keep the same on every page -->
+        <footer class="site-footer">
+          <p class="tagline">Empowering GUCians One Click at a Time</p>
+          <div class="footer-row">
+            <span>© 2025 GUC Easy Way Out. Developed by Malak Abdulgawad</span>
+            <span class="footer-links">
+              <a
+                class="link"
+                href="https://www.linkedin.com/in/malak-abdulgawad/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+              <a class="link" href="https://www.instagram.com/_some1.unknown/" target="_blank" rel="noopener"
+                >Instagram</a
+              >
+              <a class="link" href="mailto:malak.abdulgawad1934@gmail.com">Email</a>
+            </span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
 </html>

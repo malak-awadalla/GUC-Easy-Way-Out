@@ -1,91 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GUC Handouts</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .details{
-            background-color: #bdbec2 ;
-            padding: 40px;
-            text-align: center;
-            border-radius: 50% ;
-            font-size: large;
-            font-weight: 500;
-            box-shadow: 4px 4px 10px #555555;
-            align-items: center; 
-            justify-content: center;
-            margin-bottom: 8px;
-            width: 400px;
-            
+    <meta name="description" content="All handouts you need for all majors are here!" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+    />
+    <link rel="icon" href="image/favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/nav.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="wrap">
+        <!-- Header and menu: keep the same on every page -->
+        <header class="site-header">
+          <a class="link back" href="index.html"
+            ><svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5l-5 5 5 5"></path></svg
+            >Back</a
+          >
+          <a class="link brand" href="index.html">GUC Easy Way Out</a>
+          <button class="link menu-button" type="button" popovertarget="menu">Menu</button>
+          <nav class="menu" id="menu" aria-label="Main" popover>
+            <a class="link" href="index.html">Home</a>
+            <a class="link" href="guc-handouts.html" aria-current="page">Handouts</a>
+            <a class="link" href="../GUC-calculator/index.html">Calculator</a>
+            <a class="link" href="../GUC-Clubs/index.html">Clubs</a>
+            <a class="link" href="Courses-platform.html">Courses</a>
+            <a class="link" href="about-us.html">About</a>
+          </nav>
+        </header>
 
-        }
-        .details:hover{
-            background-color: #585b69;
-            scale: 1.15;
-        }
-    </style>
-</head>
-<body class="bg-[url('image/Mauve.jpg')] bg-cover bg-center">
-    <div class="flex flex-col items-center mt-10 mx-auto w-full max-w-[1000px] px-4 sm:px-6 lg:px-8">
-
-    <div class=" flex flex-col text-center mb-12">
-        <a href="index.html" class=" font-extrabold text-5xl sm:text-7xl text-white">GUC HANDOUTS</a>
-        <a href="index.html" class="mt-4 text-white ">all handouts you need for all majors are here!</a>
-    </div>
-    <div class=" mb-20 flex flex-row flex-wrap items-center justify-center gap-10 mb-10 mt-10 ">
-
-    
-        <a href="https://drive.google.com/drive/folders/0BzEl8pp_zP5efnlONkxEb1NIM25zZ0lsa0NKdTgwWEk2LW40MkpHNnBhaXJsTFJrem9GZ2c?resourcekey=0-JkDKwF0v_qAlpJUXucvLTg" target="_blank" class="mx-4 w-full sm:w-96 details flex">
-        <div class="flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-            <img src="image\engineer.png" class="item-center w-8 h-8 object-cover">
-        </div>
-        <span class="text-xl font-semibold whitespace-nowrap text-fuchsia-950 ">ENGINEERING</span>
-        </a>
-        <a href="https://drive.google.com/drive/folders/1YQQtW8C00p7mXnYfn7PXvgj4gFPnTpeK" target="_blank" class=" mx-4 w-full sm:w-96 details flex">
-        <div class="flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-            <img src="image\medicine.png" class="item-center w-8 h-8 object-cover">
-        </div>
-        <span class="text-xl font-semibold whitespace-nowrap text-fuchsia-950">PHARMACY</span>
-        </a>
-    
-        <a class=" w-full sm:w-96 details flex mx-4">
-        <div class="flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-            <img src="image\business-intelligence.png" class="item-center w-8 h-8 object-cover">
-        </div>
-        <div class="flex flex-col">
-        <span class="text-xl font-semibold whitespace-nowrap text-fuchsia-950">MANAGEMENT</span>
-        <p class="font-thin">coming soon!</p>
-        </div>
-        </a>
-        <a class="w-full sm:w-96 details flex mx-4">
-        <div class="flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-            <img src="image\auction.png" class="item-center w-8 h-8 object-cover">
-        </div>
-        <div class="flex flex-col">
-        <span class="text-xl font-semibold whitespace-nowrap text-fuchsia-950">LAW</span>
-        <p class="font-thin">coming soon!</p>
-        </div>
-    </a>
-    
-    </div>
-    
-    
-    
-    <div class="w-full w-screen bg-transparent flex flex-col items-center ">
-            <div class=" flex flex-row  items-center gap-4 mt-3">
-                <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image.png" >
-                </a>
-                <a href="mailto:malak.abdulgawad1934@gmail.com" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image (1).png" >
-                </a>
-                <a href="https://www.instagram.com/_some1.unknown/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\insta.png" >
-                </a>
+        <main>
+          <!-- Title -->
+          <section class="hero small">
+            <div class="horizon" aria-hidden="true"></div>
+            <div class="hero-text">
+              <h1>GUC Handouts</h1>
+              <p>All handouts you need for all majors are here!</p>
             </div>
-            <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="text-1xl font-semibold mb-3 mt-2 text-white text-center underline"> Developed by Malak Abdulgawad</a>
-            <h2 class=" text-white text-center" >©2025 GUC Handouts. All Rights Reserved.</h2>
-    </div>
-    </div>    
+          </section>
 
-</body>
+          <!-- Page content -->
+          <section class="content" aria-label="Majors">
+            <div class="bento">
+              <a
+                class="card wide champagne"
+                href="https://drive.google.com/drive/folders/0BzEl8pp_zP5efnlONkxEb1NIM25zZ0lsa0NKdTgwWEk2LW40MkpHNnBhaXJsTFJrem9GZ2c?resourcekey=0-JkDKwF0v_qAlpJUXucvLTg"
+                target="_blank"
+                rel="noopener"
+              >
+                <img class="major-icon" width="84" height="84" src="image/engineer.png" alt="" />
+                <div class="card-text">
+                  <h2>Engineering</h2>
+                  <p>Open the Drive folder.</p>
+                </div>
+              </a>
+              <a
+                class="card wide mauve"
+                href="https://drive.google.com/drive/folders/1YQQtW8C00p7mXnYfn7PXvgj4gFPnTpeK"
+                target="_blank"
+                rel="noopener"
+              >
+                <img class="major-icon" width="84" height="84" src="image/medicine.png" alt="" />
+                <div class="card-text">
+                  <h2>Pharmacy</h2>
+                  <p>Open the Drive folder.</p>
+                </div>
+              </a>
+              <div class="card wide soon">
+                <img class="major-icon" width="84" height="84" src="image/business-intelligence.png" alt="" />
+                <div class="card-text">
+                  <h2>Management</h2>
+                  <p>Coming soon!</p>
+                </div>
+              </div>
+              <div class="card wide soon">
+                <img class="major-icon" width="84" height="84" src="image/auction.png" alt="" />
+                <div class="card-text">
+                  <h2>Law</h2>
+                  <p>Coming soon!</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <!-- Footer: keep the same on every page -->
+        <footer class="site-footer">
+          <p class="tagline">Empowering GUCians One Click at a Time</p>
+          <div class="footer-row">
+            <span>© 2025 GUC Easy Way Out. Developed by Malak Abdulgawad</span>
+            <span class="footer-links">
+              <a
+                class="link"
+                href="https://www.linkedin.com/in/malak-abdulgawad/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+              <a class="link" href="https://www.instagram.com/_some1.unknown/" target="_blank" rel="noopener"
+                >Instagram</a
+              >
+              <a class="link" href="mailto:malak.abdulgawad1934@gmail.com">Email</a>
+            </span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
 </html>

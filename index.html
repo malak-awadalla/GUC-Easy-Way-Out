@@ -1,272 +1,347 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-F5J1ZH5NNL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F5J1ZH5NNL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
 
-  gtag('config', 'G-F5J1ZH5NNL');
-</script>
+      gtag('config', 'G-F5J1ZH5NNL');
+    </script>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GUC Easy Way Out</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .details{
-            height: 13rem;
-            
-            border-radius: 0.5rem;
-            background-color: #8694cf;
-            color: white;
-            font-weight: 600;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
-                        0 2px 4px -1px rgba(0, 0, 0, 0.06); 
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden; 
-            transition-property: all; 
-            transition-duration: 300ms;
-            transition-timing-function: ease-in-out;
-            text-align: center;
-            padding: 1rem; 
-        }
-        .details:hover{
-            height: 14rem; 
-             
-            background-color: #07175e; 
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
-                        0 4px 6px -2px rgba(0, 0, 0, 0.05); 
-            transform: scale(1.1); 
-
-        }
-
-        .details2{
-            height: 13rem;
-            
-            border-radius: 0.5rem;
-            background-color: #b9c3ed;
-            color: white;
-            font-weight: 600;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
-                        0 2px 4px -1px rgba(0, 0, 0, 0.06); 
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden; 
-            transition-property: all; 
-            transition-duration: 300ms;
-            transition-timing-function: ease-in-out;
-            text-align: center;
-            padding: 1rem; 
-        }
-
-        .details2:hover{
-            height: 14rem; 
-             
-            background-color: #07175e; 
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
-                        0 4px 6px -2px rgba(0, 0, 0, 0.05); 
-            transform: scale(1.1); 
-
-        }
-
-        .inner-details{
-            position: absolute;
-            top: 0;
-            right: 0;
-            bottom: 0;
-            left: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition-property: opacity;
-            transition-duration: 300ms;
-            z-index: 20;
-        }
-        .inner-details:hover{
-            opacity:1;
-        }
-
-        .idk{
-            position: absolute;
-            top: 0;
-            right: 0;
-            bottom: 0;
-            left: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            transition-property: opacity;
-            transition-duration: 300ms;
-            z-index: 10;
-            gap: 0.75rem;
-        }
-    </style>
+    <meta
+      name="description"
+      content="Forget the chaos. We're here to make your GUC journey smoother, faster, and way easier."
+    />
+    <!-- The name search engines and shared links should show -->
+    <meta property="og:site_name" content="GUC Easy Way Out" />
+    <meta property="og:title" content="GUC Easy Way Out" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GUC Easy Way Out",
+        "url": "https://malak-awadalla.github.io/GUC-Easy-Way-Out/"
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+    />
+    <link rel="icon" href="image/favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/nav.js" defer></script>
+    <script src="js/search.js" defer></script>
   </head>
+  <body>
+    <div class="page">
+      <div class="wrap">
+        <!-- Header and menu: keep the same on every page -->
+        <header class="site-header">
+          <a class="link brand" href="index.html">GUC Easy Way Out</a>
+          <button class="link menu-button" type="button" popovertarget="menu">Menu</button>
+          <nav class="menu" id="menu" aria-label="Main" popover>
+            <a class="link" href="index.html" aria-current="page">Home</a>
+            <a class="link" href="guc-handouts.html">Handouts</a>
+            <a class="link" href="../GUC-calculator/index.html">Calculator</a>
+            <a class="link" href="../GUC-Clubs/index.html">Clubs</a>
+            <a class="link" href="Courses-platform.html">Courses</a>
+            <a class="link" href="about-us.html">About</a>
+          </nav>
+        </header>
 
-    <body class= "bg-[url('image/back.jpg')] bg-cover bg-center  min-h-screen" >
-        <div class="flex flex-col items-center mt-10 px-6 sm:px-14 lg:px-10">
-            <div class="top-section flex flex-col items-center  mb-10"> 
-                <h1 class=" text-5xl sm:text-6xl font-bold mb-8 mt-4 text-slate-50 text-center">GUC <br> Easy Way Out</h1>
-                <h2 class="text-xl sm:text-xl mb-4 text-slate-50 text-center">Forget the chaos. We're here to make your GUC journey smoother, faster, and way easier.</h2>
+        <main>
+          <!-- Title -->
+          <section class="hero">
+            <div class="horizon" aria-hidden="true"></div>
+            <div class="hero-text">
+              <h1>GUC<br />Easy Way Out</h1>
+              <p>Forget the chaos. We're here to make your GUC journey smoother, faster, and way easier.</p>
             </div>
+          </section>
 
-            <div class=" middle-section flex flex-wrap items-center justify-center gap-5 w-full">
-                <a href="https://guc-switching-groups.vercel.app/" target="_blank" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\arrow.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-slate-50">Switching Groups</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Find your desired group & tutorial for an easier semester!
-                    </span>
-                </a>
-
-                <a href="https://malak-awadalla.github.io/GUC-calculator/" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details2 group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\calculator.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-blue-900">GPA Calculator</span>
-                    </div>
-
-                    <span class="inner-details">
-                         Stay on top of your academic game. Track your progress & calculate your GPA with ease.
-                    </span>
-                </a>
-
-                <a href="https://malak-awadalla.github.io/GUC-Clubs/index.html" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\users.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-slate-50">Club Explorer</span>
-                    </div>
-
-                    <span class="inner-details">
-                    Step away from your desk, discover new interests & meet new people!                    </span>
-                </a>
-
+          <!-- Search, filters and tool cards -->
+          <section class="tools" aria-label="Tools">
+            <div class="toolbar">
+              <label class="search">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                >
+                  <circle cx="9" cy="9" r="6"></circle>
+                  <path d="M13.5 13.5L17 17"></path>
+                </svg>
+                <input type="search" aria-label="Search tools" placeholder="What do you need?" />
+              </label>
+              <div class="tabs">
+                <button type="button" data-group="all" aria-pressed="true">All</button>
+                <button type="button" data-group="grades" aria-pressed="false">Grades</button>
+                <button type="button" data-group="semester" aria-pressed="false">Semester</button>
+                <button type="button" data-group="campus" aria-pressed="false">Campus</button>
+              </div>
+            </div>
+            <div class="bento">
+              <a
+                class="card wide plum"
+                href="../GUC-calculator/index.html"
+                data-group="grades"
+                data-words="gpa calculator track progress grades"
+              >
+                <div class="gpa" aria-hidden="true">
+                  <svg
+                    width="112"
+                    height="112"
+                    viewBox="0 0 112 112"
+                    fill="none"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  >
+                    <circle cx="56" cy="56" r="46" stroke="var(--plum-light)"></circle>
+                    <path d="M56 10 A46 46 0 1 1 12.3 41.8" stroke="var(--champagne)"></path>
+                  </svg>
+                  <div class="grades">
+                    <span>Math <b>A+</b></span
+                    ><span>Physics <b>B+</b></span
+                    ><span>German <b>A-</b></span>
+                  </div>
                 </div>
-
-                
-                
-            
-
-            <div class=" middle-section flex flex-wrap item-center justify-center gap-5 mt-5 w-full">
-
-                 <a href="https://www.gpa-converter.sherlemious.com/" target="_blank" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details2 group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\globe.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-blue-900">GPA Converter</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Convert your German GPA to American!
-                    </span>
-                </a>
-                 <a href="https://chromewebstore.google.com/detail/enndgogigccocaklahipianacdgepckm?utm_source=item-share-cb" target="_blank" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\hard-drive-download.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-slate-50">GUC Downloader</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Download GUC files with their actual names (e.g., “(MATH 401) Lecture 5”) — saving you time and frustration.
-                    </span>
-                </a>
-
-                <a href="guc-handouts.html" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details2 group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\book-open-text.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-blue-900">GUC Handouts</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Find all lectures, tutorials, handouts, past quizzes & exams here!
-                    </span>
-                </a>
-
-                <a href="https://wispoflife.github.io/calculy/" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\users.png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-slate-50">Calculy</span>
-                    </div>
-
-                    <span class="inner-details">
-                     Figure out exactly what score you need on your final exam to reach your target grade (A+ down to D)                </span>
-                </a>
-
-                <a href="Courses-platform.html" class=" w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details2 group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\briefcase-business (1).png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-blue-900">Courses</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Elevate your education & enrich your skills w/ new courses!
-                    </span>
-                </a>
-                <a href="about-us.html" class="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.33%-14px)] details group">
-                    <div class=" idk group-hover:opacity-0">
-                        <div class=" flex w-12 h-12 mb-2 items-center rounded-full overflow-hidden shadow-lg bg-white shadow mx-4 justify-center">
-                            <img src="image\hourglass (3).png" class=" item-center w-8 h-8 object-cover">
-                        </div>
-                        <span class="text-xl font-semibold whitespace-nowrap text-slate-50">About Us</span>
-                    </div>
-
-                    <span class="inner-details">
-                        Get in Touch!
-                    </span>
-                </a>
-                
-            </div>
-
-            <div class="mt-10 sm:w-[600px] sm:h-[200px] rounded-md border-2 border-blue-900 bg-white p-4  flex flex-col items-center justify-center">
-                <h1 class=" text-2xl font-semibold mb-6 text-lg text-indigo-900 text-center">Empowering GUCians One Click at a Time</h1>
-                <h2 class="  text-gray-700 text-center">Navigate through our comprehensive educational platform designed to enhance your academic experience. Each section is carefully crafted to provide you with the tools and resources you need.</h2>
-            </div>
-
-            <div class="w-screen bg-white bottom-section flex flex-col items-center mt-16">
-                    <div class=" flex flex-row  items-center gap-4 mt-3">
-                        <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image.png" >
-                        </a>
-                        <a href="mailto:malak.abdulgawad1934@gmail.com" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\cropped_circle_image (1).png" >
-                        </a>
-                        <a href="https://www.instagram.com/_some1.unknown/" target="_blank" class="w-9 h-9 hover:scale-105"> <img src="image\insta.png" >
-                        </a>
-                    </div>
-                    <a href="https://www.linkedin.com/in/malak-abdulgawad/" target="_blank" class="text-1xl font-semibold mb-3 mt-2 text-indigo-900 text-center underline"> Developed by Malak Abdulgawad</a>
-                    <h2 class=" text-gray-700 text-center" >©2025 GUC Easy Way Out. Empowering education through technology.</h2>
+                <div class="card-text">
+                  <h2>GPA Calculator</h2>
+                  <p>Track your progress with ease.</p>
                 </div>
-        </div>
+              </a>
+              <a
+                class="card mauve"
+                href="guc-handouts.html"
+                data-group="semester"
+                data-words="guc handouts lectures tutorials past quizzes exams files"
+              >
+                <div class="sheets" aria-hidden="true">
+                  <span class="sheet">Lectures</span><span class="sheet">Tutorials</span
+                  ><span class="sheet">Exams</span>
+                </div>
+                <div class="card-text">
+                  <h2>GUC Handouts</h2>
+                  <p>Lectures, tutorials, past quizzes and exams.</p>
+                </div>
+              </a>
+              <a
+                class="card mauve-pale"
+                href="https://www.gpa-converter.sherlemious.com/"
+                target="_blank"
+                rel="noopener"
+                data-group="grades"
+                data-words="gpa converter german american"
+              >
+                <div class="convert" aria-hidden="true">
+                  <span>German <span>DE</span></span
+                  ><span>American <span>US</span></span>
+                </div>
+                <div class="card-text">
+                  <h2>GPA Converter</h2>
+                  <p>German GPA to American.</p>
+                </div>
+              </a>
+              <a
+                class="card mauve-pale"
+                href="https://guc-switching-groups.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                data-group="semester"
+                data-words="switching groups tutorial schedule switch"
+              >
+                <svg aria-hidden="true" width="124" height="104" viewBox="0 0 124 104" fill="none">
+                  <rect x="1" y="1" width="76" height="60" rx="16" fill="var(--mauve-dark)"></rect>
+                  <rect x="47" y="43" width="76" height="60" rx="16" fill="var(--plum)"></rect>
+                  <path
+                    d="M95 14c10 2 16 9 17 19M106 28l6 6 6-7M29 90c-10-2-16-9-17-19M18 76l-6-6-6 7"
+                    stroke="var(--plum)"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <g fill="var(--plum)">
+                    <circle cx="28" cy="26" r="6"></circle>
+                    <circle cx="46" cy="26" r="6"></circle>
+                  </g>
+                  <g fill="var(--white)">
+                    <circle cx="76" cy="73" r="6"></circle>
+                    <circle cx="94" cy="73" r="6"></circle>
+                  </g>
+                </svg>
+                <div class="card-text">
+                  <h2>Switching Groups</h2>
+                  <p>Find your desired group and tutorial.</p>
+                </div>
+              </a>
+              <a
+                class="card mauve"
+                href="../GUC-Clubs/index.html"
+                data-group="campus"
+                data-words="club explorer clubs people interests"
+              >
+                <svg aria-hidden="true" width="112" height="112" viewBox="0 0 112 112" fill="none">
+                  <circle cx="56" cy="56" r="54" stroke="var(--mauve-dark)" stroke-width="1.5"></circle>
+                  <circle cx="56" cy="56" r="33" stroke="var(--mauve-dark)" stroke-width="1.5"></circle>
+                  <circle cx="56" cy="56" r="15" fill="var(--plum)"></circle>
+                  <circle cx="94" cy="18" r="9" fill="var(--champagne)"></circle>
+                  <circle cx="24" cy="48" r="7" fill="var(--champagne)"></circle>
+                  <circle cx="72" cy="85" r="6" fill="var(--plum)"></circle>
+                  <circle cx="22" cy="98" r="6" fill="var(--champagne)"></circle>
+                </svg>
+                <div class="card-text">
+                  <h2>Club Explorer</h2>
+                  <p>New interests, new people.</p>
+                </div>
+              </a>
+              <a
+                class="card wide champagne"
+                href="https://wispoflife.github.io/calculy/"
+                target="_blank"
+                rel="noopener"
+                data-group="grades"
+                data-words="calculy final exam score target grade"
+              >
+                <div class="target" aria-hidden="true">
+                  <b>A+</b><span class="bars"><span>A+ target</span><span>B</span><span>C</span></span>
+                </div>
+                <div class="card-text">
+                  <h2>Calculy</h2>
+                  <p>The exact final exam score you need to reach your target grade.</p>
+                </div>
+              </a>
+              <a
+                class="card wide mauve"
+                href="https://chromewebstore.google.com/detail/enndgogigccocaklahipianacdgepckm"
+                target="_blank"
+                rel="noopener"
+                data-group="semester"
+                data-words="guc downloader download files names cms"
+              >
+                <div class="files" aria-hidden="true">
+                  <span>download(17).pdf</span
+                  ><span
+                    >(MATH 401) Lecture 5<svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                      <circle cx="11" cy="11" r="11" fill="var(--white)"></circle>
+                      <path
+                        d="M6.5 11.5l3 3 6-6.5"
+                        stroke="var(--plum)"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path></svg
+                  ></span>
+                </div>
+                <div class="card-text">
+                  <h2>GUC Downloader</h2>
+                  <p>Download GUC files with their actual names.</p>
+                </div>
+              </a>
+              <a
+                class="card mauve-pale"
+                href="https://guc-free-rooms.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                data-group="campus"
+                data-words="guc free rooms room finder empty classrooms study building period schedule"
+              >
+                <svg aria-hidden="true" width="124" height="104" viewBox="0 0 124 104" fill="none">
+                  <rect x="0" y="0" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="32" y="0" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="64" y="0" width="28" height="30" rx="8" fill="var(--plum)"></rect>
+                  <rect x="96" y="0" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="0" y="37" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="32" y="37" width="28" height="30" rx="8" fill="var(--plum)"></rect>
+                  <rect x="64" y="37" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="96" y="37" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="0" y="74" width="28" height="30" rx="8" fill="var(--plum)"></rect>
+                  <rect x="32" y="74" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="64" y="74" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <rect x="96" y="74" width="28" height="30" rx="8" fill="var(--mauve-dark)"></rect>
+                  <path
+                    d="M72 15l4 4 8-9"
+                    stroke="var(--white)"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+                <div class="card-text">
+                  <h2>Free Rooms</h2>
+                  <p>Find an empty classroom by day and period.</p>
+                </div>
+              </a>
+              <a
+                class="card plum"
+                href="Courses-platform.html"
+                data-group="campus"
+                data-words="courses skills learn education"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="100%"
+                  height="112"
+                  viewBox="0 0 520 112"
+                  preserveAspectRatio="none"
+                  fill="none"
+                >
+                  <path
+                    d="M0 100 C120 98 150 70 240 66 S400 30 520 8 V112 H0 Z"
+                    fill="var(--plum-light)"
+                  ></path>
+                  <path
+                    d="M0 100 C120 98 150 70 240 66 S400 30 520 8"
+                    stroke="var(--champagne)"
+                    stroke-width="3"
+                    vector-effect="non-scaling-stroke"
+                  ></path>
+                </svg>
+                <div class="card-text">
+                  <h2>Courses</h2>
+                  <p>Elevate your education and enrich your skills.</p>
+                </div>
+              </a>
+            </div>
+            <p class="no-match" role="status" hidden>No tool matches that. Try "GPA", "exam" or "clubs".</p>
+          </section>
+        </main>
 
-        
-    </body>
+        <!-- Footer: keep the same on every page -->
+        <footer class="site-footer">
+          <p class="tagline">Empowering GUCians One Click at a Time</p>
+          <div class="footer-row">
+            <span>© 2025 GUC Easy Way Out. Developed by Malak Abdulgawad</span>
+            <span class="footer-links">
+              <a
+                class="link"
+                href="https://www.linkedin.com/in/malak-abdulgawad/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+              <a class="link" href="https://www.instagram.com/_some1.unknown/" target="_blank" rel="noopener"
+                >Instagram</a
+              >
+              <a class="link" href="mailto:malak.abdulgawad1934@gmail.com">Email</a>
+            </span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
 </html>
-
-
